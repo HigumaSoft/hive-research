@@ -49,6 +49,29 @@ Raw GitHub opened (primary text, main branch, 2026-12-02): vercel-labs/agent-ski
 - Real-team level: Thoughtworks Radar trial of mattpocock/skills (Medium).
 Left: Q2 currency checks per bee; Q3 OpenAI half from secondary; a few more candidate reads; report.
 
+### Checkpoint 5 — Q2 currency checks and more candidates
+Searches (all secondary accounts unless noted):
+16. Scrum Guide Expansion Pack → released June 2025, repo has a 2026.1 path; changes not described. Round Dancer's "2026 Expansion Pack" holds (Medium).
+17. DORA 2025 → "State of AI-assisted Software Development" (~5,000 respondents; AI as amplifier; DORA AI Capabilities Model; seven team profiles).
+18. DORA metrics → dora.dev history page (via search): five metrics in two factors, throughput (change lead time, deployment frequency, failed deployment recovery time) and instability (change fail rate, deployment rework rate, added 2024). Fanner's "four measures … time to restore" is out of date (Medium).
+19. OWASP → Top 10 for Agentic Applications 2026 (released 9 Dec 2025, genai.owasp.org); LLM Top 10 2026 reported by vendors (excessive agency up to #3) – unverified. Gate Guard names "LLM applications 2025" and "OWASP's work on agentic AI threats": update to the Agentic Top 10 (Medium; LLM 2026 Low).
+20. NIST SSDF → SP 800-218r1 (SSDF 1.2) initial public draft Dec 2025 (nvlpubs.nist.gov). Gate Guard cites 800-218 (final 1.1): note the draft (Medium). ASVS 5.0 and SLSA versions not found by search (not checked).
+21. ISTQB → CT-GenAI v1.0 (2025), v1.1 reported Apr 2026; CT-AI v2.0 now only testing AI systems. Taste Guard could add CT-GenAI for testing with AI (Low-Medium).
+22. Twelve-Factor → open-sourced Nov 2024, community revision under way (12factor.net blog). Comb Builder: note it's being revised (Low).
+23. WCAG → WCAG 2.2 is ISO/IEC 40500:2025 (Oct 2025); WCAG 3 still Working Draft (Sept 2026 drafts), won't supersede 2. Shape Builder current (Medium).
+24. Meta ACH → mutation-guided LLM test generation (arXiv 2501.12862, FSE Companion '25; Meta engineering blog). Taste Guard's "mutation testing … Meta" holds (Medium).
+25. AGENTS.md → contributed to Linux Foundation's Agentic AI Foundation, 9 Dec 2025 (OpenAI announcement, via search). Storer could name the steward (Low).
+26. Kanban → Kanban Guide 2025.5 (May 2025, Kanban University); Kanban Guide for Scrum Teams still 2021. Round Dancer's "Kanban flow metrics" holds; could name a guide (Low).
+27. LLM architecture → no study found that measures "over-engineering" of LLM designs; studies on conformance, "architectural rot", ADR generation (context-aware prompting, 3–5 prior records best). Frame Builder's over-engineering claim not confirmed by this search (Low).
+28. SRE skills → GitHub github/awesome-copilot `incident-postmortem` (MIT); others community.
+29. Docs skills → Diátaxis/Google-style community skills; none from Google or Diátaxis's author.
+30. Synthetic users → 2026 preprints (drift under intervention; statistical calibration, Hullman et al.; design preferences fail) and NN/g. Forager current; could add calibration with a human sample (Low).
+31. Skill-authoring research → Destefanis, "Authoring Agent Skills: A Software-Engineering Approach" (arXiv 2607.25032, UCL); "From Anatomy to Smells" SKILL.md study (arXiv 2607.01456, 238 skills); arXiv 2607.00911 on how skills are maintained. Leads.
+
+Raw GitHub (primary text): anthropics/claude-plugins-official root and plugin folder LICENSE files for code-review, security-guidance, pr-review-toolkit, feature-dev: Apache-2.0. pr-review-toolkit README: six review agents incl. silent-failure-hunter, pr-test-analyzer; `code-simplifier` refactors (edits), used "After passing code review". github/awesome-copilot LICENSE MIT; skills/incident-postmortem/SKILL.md (Google SRE format, blameless, "Never invent timestamps, metrics, names, or causes", asks user for inputs, writes docs/postmortems/).
+
+Left: write report.
+
 
 ## Run 2026-12-02 — set-up step 0 inventory
 
