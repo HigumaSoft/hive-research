@@ -1,5 +1,7 @@
 # Progress — skills-for-the-bees
 
+**Run 3 stop note (after the report was pushed, ~15:42 UTC):** the session newly exposed an MCP server not on the permitted list: `ccd_session`, with operations `spawn_task` and `dismiss_task`. Per the run prompt's set-up rule (stop on any other MCP server, applied to newly exposed tools), the run stopped here. Neither was invoked. The research and report were already complete and pushed; nothing was done after this appeared except this note.
+
 ## Run 2026-12-02 (third run, continuation) — set-up step 0 inventory
 
 Taken from session-provided metadata only; no server invoked, probed or reconnected.
