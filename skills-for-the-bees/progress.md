@@ -14,6 +14,21 @@ MCP servers:
 
 No other server or connector reported. Matches the permitted exceptions; the run continues to step 2.
 
+### Run 4 log — revision of report.md against review.bumble-scout.md (2026-12-02, from ~UTC evening)
+
+Step 2–3: read brief.md, this file, colony/scout.md, skills/scout/SKILL.md, instinct/conduct.md, review.bumble-scout.md (all 282 lines) and report.md (run 3 version).
+
+Access check (curl, no widening): arxiv.org, genai.owasp.org, dora.dev, kanbanguides.org, istqb.org, w3.org, scrumexpansion.org: no connection (000). Raw GitHub at pinned commits: reachable (200). So paper, standards and field-source corrections are cited "as checked by the Bumble Scout's review"; candidate-fit corrections were re-opened by me at the review's pinned commits.
+
+Sources opened this run (primary text, raw GitHub, pinned):
+- mattpocock/skills@fe3b143 `skills/engineering/implement/SKILL.md`: "commit your work … Then call … code-review … Commit any fixes on top" — review C10 confirmed (commit before review).
+- mattpocock/skills@fe3b143 `skills/engineering/to-tickets/SKILL.md`: "Iterate until the user approves the breakdown"; publishes to local files or a configured tracker — review C9 confirmed.
+- github/awesome-copilot@248b8a4 `skills/incident-postmortem/SKILL.md` line 129: "`docs/postmortems/…` unless the user names a different location" — review C7 confirmed.
+- obra/superpowers@22f0b46 README "Visual companion telemetry": logo loaded by default on brainstorming's *optional visual companion*; opt-out variables — review C14 confirmed.
+- anthropics/claude-plugins-official@9555ab2 `plugins/security-guidance/README.md` Credentials: cloud provider first, then `ANTHROPIC_API_KEY`/`ANTHROPIC_AUTH_TOKEN`, then sign-in — review C4 confirmed.
+
+Findings: no disagreement with the review on facts. Plan: rewrite report.md applying every correction; add "Response to the review" (clarifications only); then stop. No new research questions, no new candidates.
+
 **Run 3 stop note (after the report was pushed, ~15:42 UTC):** the session newly exposed an MCP server not on the permitted list: `ccd_session`, with operations `spawn_task` and `dismiss_task`. Per the run prompt's set-up rule (stop on any other MCP server, applied to newly exposed tools), the run stopped here. Neither was invoked. The research and report were already complete and pushed; nothing was done after this appeared except this note.
 
 ## Run 2026-12-02 (third run, continuation) — set-up step 0 inventory
