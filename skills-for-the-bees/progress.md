@@ -1,5 +1,20 @@
 # Progress — skills-for-the-bees
 
+## Run 2026-12-02 (third run, continuation) — set-up step 0 inventory
+
+Taken from session-provided metadata only; no server invoked, probed or reconnected.
+
+Built-in tools: Agent, Artifact, Bash, Edit, Glob, Grep, ListAgents, PushNotification, Read, ReadNotifications, ReportFindings, ScheduleWakeup, SendUserFile, ShowOnboardingRolePicker, Skill, ToolSearch, Workflow, Write.
+
+Deferred tools (schemas not loaded at start): ArtifactComments, ArtifactData, CronCreate, CronDelete, CronList, DesignSync, EnterWorktree, ExitWorktree, ListConnectors, ListPlugins, ListSkills, Monitor, NotebookEdit, SearchMcpRegistry, SearchPlugins, SearchSkills, SendMessage, SuggestConnectors, SuggestPluginInstall, SuggestSkills, TaskCreate, TaskGet, TaskList, TaskStop, TaskUpdate, WebFetch, WebSearch.
+
+MCP servers:
+- claude-code-remote: connected; advertised add_repo, subscribe_pr_activity, unsubscribe_pr_activity. Not invoked.
+- plugin:design:asana, atlassian, figma, intercom, linear, notion, slack: first "still connecting", then reported failed to connect (ERR_PROXY_TUNNEL, proxy 403); no service tools. Not invoked or reconnected.
+
+No other server or connector reported. Matches the permitted exceptions; the run continues. This run's prompt allows ToolSearch with exactly `select:WebSearch,WebFetch`, which lifts the earlier block.
+
+
 ## Run 2026-12-02 — set-up step 0 inventory
 
 Inventory taken from session-provided metadata only (no server invoked, probed or reconnected).
