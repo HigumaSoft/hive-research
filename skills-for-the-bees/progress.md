@@ -29,6 +29,11 @@ Sources opened this run (primary text, raw GitHub, pinned):
 
 Findings: no disagreement with the review on facts. Plan: rewrite report.md applying every correction; add "Response to the review" (clarifications only); then stop. No new research questions, no new candidates.
 
+### Run 4 checkpoint — stopped: revision done (~16:30 UTC)
+report.md revised and pushed (`docs: skills research report`). Applied: SkillsBench v4 and SWE-Skills-Bench v2 as current results (v3/v1 marked historical, with why); evidence and judgement split (section 1.1/1.2); "no significant effect" not read as no effect; "none exists" confidence withdrawn; OWASP Agentic as complement to LLM Top 10 2025; Kanban Guide 2025.5 attributed to the Kanban Guides lineage, not Kanban University; Expansion Pack 2026.1 as published edition; WCAG ISO edition and WCAG 3 wording; CT-GenAI v1.1; fit statements for security-guidance, incident-postmortem, to-tickets, implement, superpowers logo; review's commit snapshots and stars; licence wording; per-row access labels; explicit coverage (achieved / not achieved); "Response to the review" (accepts all, three clarifications).
+Confidence: High that the report now matches the review's checks; transfer to hive stays Medium.
+Why stopped: the run's task (revise the report, then stop) is done. Left: the Bumble Scout's confirmation of this revision; the Queen meeting.
+
 **Run 3 stop note (after the report was pushed, ~15:42 UTC):** the session newly exposed an MCP server not on the permitted list: `ccd_session`, with operations `spawn_task` and `dismiss_task`. Per the run prompt's set-up rule (stop on any other MCP server, applied to newly exposed tools), the run stopped here. Neither was invoked. The research and report were already complete and pushed; nothing was done after this appeared except this note.
 
 ## Run 2026-12-02 (third run, continuation) — set-up step 0 inventory
