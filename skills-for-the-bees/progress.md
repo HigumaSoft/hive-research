@@ -14,6 +14,21 @@ MCP servers:
 
 No other server or connector reported. Matches the permitted exceptions; the run continues. This run's prompt allows ToolSearch with exactly `select:WebSearch,WebFetch`, which lifts the earlier block.
 
+## Run 2026-12-02 (third run) — research log
+
+Started ~continuing from checkpoint 2. Read brief.md, progress.md, report.md (interim), colony/scout.md, skills/scout/SKILL.md, instinct/conduct.md, and the Knowledge sections of all 16 SKILL.md files.
+
+### Checkpoint 3 — tool access
+- ToolSearch `select:WebSearch,WebFetch` returned exactly those two schemas. Loaded.
+- WebSearch works. Its results are a list of links plus a summary written by the search tool: recorded as **secondary account** (never as primary text).
+- WebFetch runs through the same network policy: arxiv.org and developers.openai.com fail (host not allowed). curl re-check: arxiv.org, export.arxiv.org, developers.openai.com, iclr.cc, neurips.cc refused by the proxy (403); raw.githubusercontent.com 200; docs.claude.com 302 (reachable). So the network block from run 2 still holds for primary text; search adds only secondary accounts.
+- Plan for this run: use WebSearch for leads and secondary accounts (Q1 measured studies and popularity, Q2 currency of each bee's field sources, Q3 OpenAI half), raw GitHub for primary text of candidate skills, and label every access state. Not widening access.
+
+Searches so far:
+1. "SkillsBench benchmark agent skills arXiv" → SkillsBench, arXiv 2602.12670 (Li et al., Feb 2026, v3 Mar 2026; NeurIPS 2026 poster listed): curated skills +16.2 pp average over no skills, self-generated skills no benefit, focused 2–3-module skills beat comprehensive docs. Also leads: SWE-Skills-Bench (arXiv 2603.15401), SoK Agentic Skills (arXiv 2602.20867, notes SkillsBench needs replication). Secondary account; primary not opened (arXiv blocked).
+2. "AGENTS.md context files coding agents evaluation study arXiv" → Gloaguen et al., arXiv 2602.11988 (ETH Zurich, ICLR 2026): context files did not raise success, LLM-generated ones tended to lower it, cost +20%+. Secondary account.
+3. "Codex skills documentation SKILL.md OpenAI developers" → developers.openai.com/codex/skills: name+description required; scripts/, references/, assets/, agents/openai.yaml optional; progressive disclosure; explicit ($, /skills) and implicit invocation by description; skill-creator and skill-installer bundled. Secondary account; page not opened.
+
 
 ## Run 2026-12-02 — set-up step 0 inventory
 
