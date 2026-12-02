@@ -16,7 +16,7 @@ No other MCP server or connector reported. Inventory matches the permitted excep
 
 ## Run 2026-12-02 — research log
 
-Status: in progress (checkpoint 1).
+Status: **stopped: blocked** (checkpoint 2, 2026-12-02 ~12:07 UTC). Interim report pushed as report.md.
 
 Done:
 - Read brief.md, colony/scout.md, skills/scout/SKILL.md, instinct/conduct.md, dance/skills.md, colony/README.md; all 16 SKILL.md files (full for the 9 full-depth bees, header and knowledge for the other 7); the skill-related decisions (H-0054, H-0055, H-0082, H-0083, H-0106–H-0109).
@@ -34,6 +34,18 @@ Findings so far:
 - Q3 (writing guidance): hive's SKILL.md files are short (25–49 lines), lowercase-hyphen names, third-person descriptions — fit. Gaps: descriptions say only "Load when working as the X" (no "what" detail or triggers); no evaluations kept with the skills (tests live in colony/*.md, three per bee, not run as evals); several time-sensitive items in the body ("2026 Expansion Pack", dated studies) with no "old patterns" handling; no checklists or feedback loops in some methods. Confidence: High for the facts read; Medium on how much it matters, since hive loads skills by role rather than by description matching.
 
 Left of the plan: candidate repositories through raw files (anthropics/skills, openai/skills, obra/superpowers, mattpocock/skills, others as leads from READMEs); OpenAI's skills guidance (not reachable); studies measuring skills (arXiv not reachable); field sources per bee for Q2.
+
+### Checkpoint 2
+
+More sources opened (raw GitHub, primary text unless noted): anthropics/skills README and skill-creator (Apache-2.0; with-skill against baseline evaluation); anthropics/claude-plugins-official README, marketplace.json, code-review and security-guidance READMEs (security-guidance can use ANTHROPIC_API_KEY, billed per token); anthropics/claude-code plugins README; openai/skills README (deprecated, points to openai/plugins); openai/plugins README; obra/superpowers README, plugin.json 7.0.2, MIT, 6 SKILL.md scanned; superpowers-evals README; mattpocock/skills README, MIT, 5 SKILL.md scanned; trailofbits/skills README, CC BY-SA 4.0. The claude.com skill-creator blog wasn't readable (rendered by script).
+
+Further unreachable: scrumguides.org, sre.google, owasp.org, dora.dev, diataxis.fr, w3.org, c4model.com, prime-radiant-inc.github.io, github.com releases (403).
+
+Findings: see report.md sections 3 and 5. No candidate reached measured or real-team evidence in what could be opened, and popularity couldn't be checked. Q2 not done (no field source reachable). Q3 done against Anthropic's guidance only; the biggest gap is no runnable evaluations with a baseline.
+
+Why stopped: blocked. No search engine, arXiv, Crossref, OpenAI docs, GitHub API or field sources are reachable through Bash. WebSearch and WebFetch are deferred tools that need ToolSearch, which this run may not call. Per the brief: blocked → report and stop, never choose.
+
+Left for a continuation: Q1 search and evidence checks (measured studies, popularity, pins); Q2 for all 16 bees; Q3's OpenAI half; licences of Anthropic plugin folders; reading pr-review-toolkit, feature-dev, webapp-testing and frontend-design in full.
 
 ---
 
