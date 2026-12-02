@@ -28,6 +28,26 @@ Searches so far:
 1. "SkillsBench benchmark agent skills arXiv" → SkillsBench, arXiv 2602.12670 (Li et al., Feb 2026, v3 Mar 2026; NeurIPS 2026 poster listed): curated skills +16.2 pp average over no skills, self-generated skills no benefit, focused 2–3-module skills beat comprehensive docs. Also leads: SWE-Skills-Bench (arXiv 2603.15401), SoK Agentic Skills (arXiv 2602.20867, notes SkillsBench needs replication). Secondary account; primary not opened (arXiv blocked).
 2. "AGENTS.md context files coding agents evaluation study arXiv" → Gloaguen et al., arXiv 2602.11988 (ETH Zurich, ICLR 2026): context files did not raise success, LLM-generated ones tended to lower it, cost +20%+. Secondary account.
 3. "Codex skills documentation SKILL.md OpenAI developers" → developers.openai.com/codex/skills: name+description required; scripts/, references/, assets/, agents/openai.yaml optional; progressive disclosure; explicit ($, /skills) and implicit invocation by description; skill-creator and skill-installer bundled. Secondary account; page not opened.
+4. "SWE-Skills-Bench …" → arXiv 2603.15401 (Mar 2026): 49 public SWE skills, ~565 tasks; 39/49 no pass-rate gain, average +1.2 pp; a later version reportedly 98 skills, 92 no significant effect, some harmful (anchor on own templates, override task instructions, up to −17 pp). SkillsBench per-domain: SE +4.5 pp vs Healthcare +51.9 pp. Leads: "Signal or Noise?" WebDev-Skills-Bench arXiv 2608.23067 (Baidu, Aug 2026, length-matched irrelevant control); "Agent Skill Evaluation and Evolution" arXiv 2606.11435. Secondary account.
+5. "OpenAI Codex skills best practices …" → Codex docs (skills, create-skill, learn/best-practices; learn.chatgpt.com build-skills): description is the trigger, say when to and when not to trigger, front-load use case and trigger words, narrow overlapping descriptions; imperative steps with explicit inputs/outputs; scripts only for deterministic behaviour; one job per skill; test prompts against the description; agents/openai.yaml can disable implicit invocation. A developers.openai.com blog names a model the summariser couldn't verify: not used. Secondary account.
+6. "agent skills security study malicious skills marketplace" → preprints: 31,132 skills analysed, script-bundling skills 2.12x more likely vulnerable (arXiv 2601.10338); 157 malicious of 98,380 (arXiv 2602.06547); malicious share differs by marketplace (one study of 238,180). Secondary account.
+7. "agent skills work but … O'Reilly Radar" → O'Reilly Radar piece (excerpts only), Tessl (activation 41% when not forced; conflicts when many installed), PostHog newsletter (wrong skill picked as more are added). Secondary, practitioner.
+8. "Signal or Noise …" → abstract-level secondary account only.
+9. stars search → listicle snapshots (Nov 2026): superpowers ~319k, mattpocock/skills ~308k, anthropics/skills ~186k. Low reliability (secondary, listicles; GitHub not reachable to confirm).
+10. "Thoughtworks Technology Radar mattpocock skills …" → Radar Vol. Nov 2026: "agent skill cognitive surrender" (Caution: adopting large community skill libraries without understanding them; unreviewed instructions reach pipelines); mattpocock/skills in Trial (small, adaptable, composable). Secondary account of the Radar pages.
+11. "Anthropic … skill-creator evals" → claude.com blog "Improving skill-creator: test, measure, and refine Agent Skills" (3 Mar 2026): evals, parallel clean-context runs, comparator A/B between versions, description tuning; "capability uplift" vs "encoded preference" skills. Secondary account with quotes.
+12. "Thoughtworks … superpowers" → Radar Apr 2026, Assess ring; not in current edition. Secondary account.
+13. ADR skills → affaan-m/ECC `architecture-decision-records`; dotts-h/claude-skills; mhylle adr. Lead.
+14. PM skills → deanpeters/Product-Manager-Skills; phuryn/pm-skills; product-on-purpose/pm-skills. Lead.
+15. accessibility skill → vercel-labs/agent-skills `web-design-guidelines`. Lead.
+
+Raw GitHub opened (primary text, main branch, 2026-12-02): vercel-labs/agent-skills README (MIT) and web-design-guidelines/SKILL.md v1.1.0 (rules bundled, pinned to upstream commit 434b7f9 with SHA-256, "Do not fetch rules from the network"); phuryn/pm-skills README (MIT, 72 skills, 9 plugins, tests workflow badge); deanpeters/Product-Manager-Skills README (v0.86, 95 skills) and LICENSE (CC BY-NC-SA 4.0); affaan-m/ECC README (MIT; 72 agents, 328 skills, hooks, memory, "continuous learning") and architecture-decision-records/SKILL.md (writes only after explicit approval).
+
+### Checkpoint 4 findings (confidence)
+- Measured evidence exists now (Medium, secondary only): curated skills help on average, but least in software engineering; most public SWE skills show no effect and some harm; self-written skills don't help; focused beats comprehensive; repository context files don't help and cost more. This supports the brief's strongest alternative (adapt in hive's words, few focused skills, test each).
+- No candidate skill has a published with/without test on hive-like work (High that none was found; Medium that none exists).
+- Real-team level: Thoughtworks Radar trial of mattpocock/skills (Medium).
+Left: Q2 currency checks per bee; Q3 OpenAI half from secondary; a few more candidate reads; report.
 
 
 ## Run 2026-12-02 — set-up step 0 inventory
