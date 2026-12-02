@@ -72,6 +72,11 @@ Raw GitHub (primary text): anthropics/claude-plugins-official root and plugin fo
 
 Left: write report.
 
+### Checkpoint 6 — stopped: answered to a scoped-scan depth (~15:40 UTC)
+report.md rewritten (replaces run 2's interim report). Answer: install nothing; adapt the with/without evaluation method; take a few ideas in hive's words; per-bee gaps in report section 4.
+Why stopped: the question is answered as far as this network allows. Primary texts of studies (arXiv) and OpenAI's docs remain blocked, so studies are secondary accounts; the report asks the owner whether the Bumble Scout should open the five decisive studies before the Queen meeting.
+Left for a continuation or the review: primary text of SkillsBench, SWE-Skills-Bench, Evaluating AGENTS.md and the two security preprints; commit pins; ASVS/SLSA/CVSS versions; docs and SRE community skills in their own files.
+
 
 ## Run 2026-12-02 — set-up step 0 inventory
 
