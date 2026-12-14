@@ -53,3 +53,7 @@
 - Crossref: Lucassen 2016 (REJ 21:383-403), Molenaar & Dalpiaz 2025 (RE'25, 10.1109/re63999.2025.00017), Femmer 2017 confirmed.
 - Findings (draft): Q1 accepted: proposal/best estimate marked to be resolved with who and by when (NASA, High for requirements practice; Medium for agile transfer); decision before Ready (DoR practice, Medium, contested by Cohn); spike/separate ticket (Medium). Rejected: open TBD with no owner/date, and vague terms. Q2: field mostly keeps flag rollout outside story AC: feature DoD, rollout issue, release step (GitLab, Thoughtworks, login.gov; Medium-High); feature-level AC including it seen nowhere as a rule, but GitLab's epic DoD and rollout issue are checked items at feature level. Q3: pass/fail by test, inspection, demonstration or analysis; observable outcome; no unverifiable terms (High).
 - Left: write report.md, push.
+
+## Checkpoint 3 (done)
+
+- `report.md` written and pushed. Stop reason: the brief's three questions are answered to a scoped scan's depth. Open items for the owner are in the report's last two sections.
