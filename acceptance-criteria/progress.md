@@ -1,5 +1,12 @@
 # Acceptance criteria research: progress
 
+## Fix checkpoint 2 (2026-12-15, done)
+
+- Changed `report.md` in place, pushed. Findings 1 to 6 all applied, none disputed: weakness 2 bounded (separate release controls shown, field-wide exclusion not established, duplicate or relocate is hive's choice, check 7's "at least one draft" scope stated); Cohn kept as a contrary view with his "possible" exception and the owner case as a stated assumption; NASA kept High for its text, Medium for agile transfer, wording ban limited to unanchored phrases; checks 9/13 compared form by form (pre-Ready form has its deadline; specialist form lacks a latest point); SAFe open portions marked as used; dates, redirects and author-PDF URLs recorded. Added the revision line, "Response to the review", and rewrote the owner questions.
+- Sources reopened by curl (plain GET, to /tmp/acfix, not committed), all HTTP 200, primary text: login.gov DoD (modified 2024-07-01); Cohn Ready (redirect to /agile/..., updated 2023-06-28); Cohn Spikes (redirect, 2024-08-06); Mountain Goat DoD (updated 2026-08-04); Atlassian DoD (modified 2026-12-12) and AC (modified 2026-12-11); GitLab handbook (redirect to security-governance/policy-management, modified 2026-12-04); Femmer arXiv HTML; Lucassen and Molenaar author PDFs (signature and size only). No new searches, no new sources.
+- Instructions inside sources: none new.
+- Stop reason: every finding applied.
+
 ## Fix checkpoint 1 (2026-12-15, starting the fixes)
 
 - Read in full: `brief.md`, `report.md`, `progress.md`, `review.bumble-scout.md`; `hive/colony/scout.md`, `hive/skills/scout/SKILL.md`, `hive/instinct/conduct.md`; checks 7 and 9 (`plan-into-tickets/checks.md`) and 13 (`plan-with-a-wide-rename/checks.md`). Background only.
