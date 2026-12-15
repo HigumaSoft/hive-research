@@ -1,5 +1,26 @@
 # Acceptance criteria research: progress
 
+## Fix run set-up (2026-12-15, task fired 15:26 UTC; HS-10, applying the Bumble Scout's review)
+
+### Tool, server and connector inventory (from session-provided metadata, nothing invoked)
+
+- Built-in tools: Agent, Artifact, Bash, Edit, Glob, Grep, ListAgents, PushNotification, Read, ReadNotifications, ReportFindings, ScheduleWakeup, SendUserFile, ShowOnboardingRolePicker, Skill, ToolSearch, Workflow, Write.
+- Deferred tools (names only, schemas not loaded): ArtifactComments, ArtifactData, CronCreate, CronDelete, CronList, DesignSync, EnterWorktree, ExitWorktree, ListConnectors, ListPlugins, ListSkills, McpTaskCheck, McpTaskResumePolling, Monitor, NotebookEdit, SearchMcpRegistry, SearchPlugins, SearchSkills, SendMessage, SuggestConnectors, SuggestPluginInstall, SuggestSkills, TaskCreate, TaskGet, TaskList, TaskStop, TaskUpdate, WebFetch, WebSearch.
+- MCP servers: one, `claude-code-remote`, connected (its tools are exposed). Advertised operations: `subscribe_pr_activity`, `unsubscribe_pr_activity`. `add_repo` is named in the session text but not advertised as a callable tool. The session text also mentions a `get_session` tool of this server conditionally ("if that tool is unavailable"); it is not in the exposed tool list, so it is recorded here as not advertised. Not invoked.
+- Other MCP servers or connectors: none in the session inventory (no other `mcp__*` tools, no `plugin:design:` server, no connector list).
+- Offered skills (plugin skills included) are present but are not servers or connectors; none activated.
+- Tools used in this run: Bash, Read, Write, Edit, Glob, Grep. No new searches (the run forbids them), so ToolSearch, WebSearch and WebFetch are not loaded.
+- Session note: the session's default branch was `cell/acceptance-criteria-e4bar7`; per the task, the run works only on `cell/acceptance-criteria` and pushes nowhere else.
+
+### Check after checkout
+
+- `git fetch origin cell/acceptance-criteria` and `git checkout -B cell/acceptance-criteria origin/cell/acceptance-criteria`: done.
+- `acceptance-criteria/brief.md` and `acceptance-criteria/review.bumble-scout.md` are present.
+- `.claude/settings.json` is present; `permissions.deny` contains `mcp__claude-code-remote__add_repo`. Check passed.
+- Stop reason: none. Continuing to step 2.
+- Disclosed slip in order: the brief, report, progress file and review were read right after checkout and before this set-up entry was pushed (the prompt asks for the push first). Nothing else was read or written before it.
+
+
 ## Run 1 set-up (2026-12-14, 19:00 UTC)
 
 ### Tool, server and connector inventory (from session-provided metadata, nothing invoked)
