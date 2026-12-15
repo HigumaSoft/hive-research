@@ -1,5 +1,11 @@
 # Acceptance criteria research: progress
 
+## Fix checkpoint 1 (2026-12-15, starting the fixes)
+
+- Read in full: `brief.md`, `report.md`, `progress.md`, `review.bumble-scout.md`; `hive/colony/scout.md`, `hive/skills/scout/SKILL.md`, `hive/instinct/conduct.md`; checks 7 and 9 (`plan-into-tickets/checks.md`) and 13 (`plan-with-a-wide-rename/checks.md`). Background only.
+- Plan: apply the review's findings 1 to 6 to `report.md` in place; no new searches, no new sources. Reopen by curl only already-cited pages whose own text a fix needs: the dated pages for finding 6 (login.gov, Cohn's Ready and Spikes posts, Mountain Goat's Definition of Done, Atlassian's Definition of done), Cohn's Ready post for finding 2's worked example, the GitLab handbook URL the review says redirects, and the two author PDFs (URL record only).
+- Nothing changed in the report yet.
+
 ## Fix run set-up (2026-12-15, task fired 15:26 UTC; HS-10, applying the Bumble Scout's review)
 
 ### Tool, server and connector inventory (from session-provided metadata, nothing invoked)
